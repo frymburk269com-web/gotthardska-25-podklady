@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src {{scriptHashes}}; style-src {{styleHashes}}; base-uri 'none'; form-action 'none'">
+  <title>Dokumenty · Материалы</title>
+  <style>
+    :root { font: 100%/1.55 system-ui, sans-serif; color: #172b25; background: #f6f6ef; }
+    body { margin: 0; }
+    #gate { max-width: 570px; margin: 14vh auto 0; padding: 0 1.25rem; }
+    #gate h1 { font: 500 2.35rem/1.1 Georgia, serif; }
+  </style>
+</head>
+<body>
+  <main id="gate">
+    <h1>Dokumenty · <span lang="ru">Материалы</span></h1>
+    <div role="status">
+      <p id="gate-cs">K otevření použijte celý odkaz, který jste obdrželi.</p>
+      <p id="gate-ru" lang="ru">Чтобы открыть материалы, используйте полученную ссылку целиком.</p>
+    </div>
+    <noscript><p lang="ru">Для открытия зашифрованной страницы разрешите JavaScript в браузере.</p></noscript>
+  </main>
+  <script>
+  (() => {
+    const sealed = {
+      iv: '{{iv}}',
+      payload: '{{payload}}'
+    };
+    let attempt = 0;
+
+    function fromBase64(value) {
+      return Uint8Array.from(atob(value.replaceAll('-', '+').replaceAll('_', '/')), character => character.charCodeAt(0));
+    }
+
+    function dataUrlBytes(value) {
+      const comma = value.indexOf(',');
+      if (comma < 0) throw new Error('Malformed data URL');
+      const header = value.slice(5, comma);
+      const data = value.slice(comma + 1);
+      const base64 = /;base64$/i.test(header);
+      return {
+        mime: header.replace(/;base64$/i, ''),
+        bytes: base64 ? fromBase64(decodeURIComponent(data)) : new TextEncoder().encode(decodeURIComponent(data))
+      };
+    }
+
+    function prepareDownloads(root) {
+      const urls = [];
+      try {
+        for (const link of root.querySelectorAll('a[download][href^="data:"]')) {
+          const { mime, bytes } = dataUrlBytes(link.getAttribute('href'));
+          const url = URL.createObjectURL(new Blob([bytes], { type: mime }));
+          urls.push(url);
+          link.setAttribute('href', url);
+        }
+      } catch (error) {
+        urls.forEach(url => URL.revokeObjectURL(url));
+        throw error;
+      }
+      return urls;
+    }
+
+    function renderEdition(plaintext) {
+      const text = new TextDecoder('utf-8', { fatal: true }).decode(plaintext);
+      const edition = new DOMParser().parseFromString(text, 'text/html');
+      const style = edition.head.querySelector('style');
+      const actions = edition.body.querySelector('script');
+      if (!style || !actions || !edition.body.querySelector('main')) throw new Error('Incomplete edition');
+      const content = document.createDocumentFragment();
+      for (const node of edition.body.children) {
+        if (node !== actions) content.append(document.importNode(node, true));
+      }
+      // Everything that can fail runs before the gate is replaced.
+      const urls = prepareDownloads(content);
+      const script = document.createElement('script');
+      script.textContent = actions.textContent;
+      document.title = edition.title;
+      document.documentElement.lang = edition.documentElement.lang;
+      document.documentElement.setAttribute('data-protected-edition', '');
+      document.head.append(document.importNode(style, true));
+      document.body.replaceChildren(content);
+      if (urls.length) {
+        window.addEventListener('pagehide', event => {
+          if (!event.persisted) urls.forEach(url => URL.revokeObjectURL(url));
+        });
+      }
+      document.body.append(script);
+    }
+
+    function showStatus(cs, ru) {
+      const csNode = document.getElementById('gate-cs');
+      const ruNode = document.getElementById('gate-ru');
+      if (csNode) csNode.textContent = cs;
+      if (ruNode) ruNode.textContent = ru;
+    }
+
+    async function unlockFromLocation() {
+      const number = ++attempt;
+      const key = new URLSearchParams(location.hash.slice(1)).get('k');
+      if (!key || !/^[A-Za-z0-9_-]{43}$/.test(key)) {
+        showStatus('K otevření použijte celý odkaz, který jste obdrželi.',
+          'Чтобы открыть материалы, используйте полученную ссылку целиком.');
+        return;
+      }
+      showStatus('Otevírám dokumenty…', 'Открываю материалы…');
+      try {
+        const importedKey = await crypto.subtle.importKey('raw', fromBase64(key), 'AES-GCM', false, ['decrypt']);
+        const plaintext = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromBase64(sealed.iv) }, importedKey, fromBase64(sealed.payload));
+        if (number !== attempt) return;
+        renderEdition(plaintext);
+        window.removeEventListener('hashchange', unlockFromLocation);
+      } catch {
+        if (number !== attempt) return;
+        showStatus('Odkaz dokument neotevřel. Zkontrolujte celý odkaz a použijte aktuální prohlížeč.',
+          'Документ не открылся. Проверьте, что ссылка скопирована целиком, и откройте её в актуальном браузере.');
+      }
+    }
+    window.addEventListener('hashchange', unlockFromLocation);
+    return unlockFromLocation();
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-AEX9aFM98rBwjaOkOTAuf6UMdhk8UYtQX4o2ermj62I='; script-src 'sha256-/KNR8TgKjoQnoWVqyHRUaspOyeeoZJe69P4+gIXTYKk='; base-uri 'none'; form-action 'none'">
+  <title>Gotthardská · Podklady pro výbor a správce</title>
+  <meta name="description" content="Prověření správy domu a účetnictví. Podklady a otázky pro výbor a správce.">
+  <style>:root {
+  color-scheme: light;
+  --ink: #172b25;
+  --muted: #4b5d55;
+  --accent: #216049;
+  --paper: #f6f6ef;
+  --white: #fff;
+  --line: #cbd5cb;
+  --green: #e7f2e8;
+  --amber: #f7edcf;
+  --urgent: #772e1e;
+  --radius: 14px;
+  font-family: system-ui, "Segoe UI", sans-serif;
+  line-height: 1.58;
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .18em; overflow-wrap: anywhere; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid #227452; outline-offset: 4px; }
+[hidden] { display: none !important; }
+button, input, select { font: inherit; }
+button, .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
+  padding: .55rem .85rem;
+  min-height: 44px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.button.primary, button.primary { color: var(--white); background: var(--accent); border-color: var(--accent); }
+.button:hover, button:hover { box-shadow: inset 0 0 0 1px var(--accent); }
+button.primary:hover, .button.primary:hover { background: #194a38; }
+.wrap { max-width: 1176px; margin: 0 auto; padding-inline: clamp(1rem, 4vw, 3.25rem); }
+.measure { max-width: 76ch; }
+.skip { position: absolute; z-index: 3; left: .75rem; top: -6rem; padding: .65rem; background: var(--white); }
+.skip:focus { top: .75rem; }
+.masthead { border-bottom: 1px solid var(--line); }
+.mastbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .55rem 1rem;
+  padding-block: .95rem;
+  flex-wrap: wrap;
+}
+.site-name { font-weight: 750; text-decoration: none; color: var(--ink); }
+.mast-note, small, .small { font-size: .875rem; color: var(--muted); }
+.lang { display: flex; gap: .3rem; align-items: center; flex-wrap: wrap; }
+.lang a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: .38rem .7rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+.lang a[aria-current="true"] { background: var(--green); border-color: var(--line); font-weight: 700; }
+.hero { padding-block: clamp(2.2rem, 6vw, 4.7rem) clamp(1.7rem, 5vw, 3.2rem); }
+.hero h1 {
+  max-width: 20ch;
+  font: 500 clamp(2.35rem, 6.3vw, 5rem)/1.07 Georgia, serif;
+  margin: .48rem 0 1rem;
+  letter-spacing: -.036em;
+}
+.hero p { font-size: clamp(1rem, 2.1vw, 1.24rem); max-width: 66ch; }
+.meta { font-size: .875rem; color: var(--accent); font-weight: 720; letter-spacing: .035em; }
+.band { border-block: 1px solid var(--line); background: #eef1e9; }
+.section-nav { display: flex; flex-wrap: wrap; column-gap: 1.35rem; padding-block: .6rem; }
+.section-nav a { display: inline-flex; min-height: 44px; align-items: center; font-size: .93rem; font-weight: 680; }
+.section {
+  padding-block: clamp(1.8rem, 5vw, 3.8rem);
+  scroll-margin-top: .8rem;
+  border-bottom: 1px solid var(--line);
+}
+h2, h3, h4 { line-height: 1.22; }
+h2 { margin: 0 0 .75rem; font: 500 clamp(1.72rem, 3.4vw, 2.8rem)/1.13 Georgia, serif; letter-spacing: -.02em; }
+h3 { margin: 1.4rem 0 .5rem; font-size: clamp(1.1rem, 2vw, 1.33rem); }
+h4 { margin: .25rem 0; font-size: 1rem; }
+p { margin: .52rem 0 .8rem; }
+ul, ol { margin: .6rem 0 1rem; padding-left: 1.42rem; }
+li + li { margin-top: .35rem; }
+.flow { display: grid; gap: .9rem; margin-top: 1.2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: .9rem; margin-top: 1.2rem; }
+.panel, .stat, .issue { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1rem, 2.4vw, 1.5rem); }
+.panel h3, .issue h3 { margin-top: 0; }
+.stat strong { display: block; margin: .27rem 0; font-size: clamp(1.27rem, 2.6vw, 1.85rem); font-variant-numeric: tabular-nums; }
+.stat p:last-child, .panel p:last-child { margin-bottom: 0; }
+.stat.alert { border-color: #d9aa9c; background: #fff7f3; color: var(--urgent); }
+.callout {
+  background: var(--amber);
+  border-left: 3px solid #97731e;
+  border-radius: 0 9px 9px 0;
+  padding: .75rem 1rem;
+  margin: 1rem 0;
+}
+.callout p { margin: 0; }
+.chip {
+  display: inline-block;
+  padding: .14em .54em;
+  border-radius: 5px;
+  background: var(--green);
+  color: #214a36;
+  font-size: .86rem;
+  font-weight: 700;
+}
+.chip.amber { background: var(--amber); color: #5a4209; }
+.chip.gray { background: #edf0ed; color: #45514a; }
+.issue { scroll-margin-top: .8rem; }
+.issue-index { columns: 2 290px; column-gap: 1.75rem; }
+.issue-index li { break-inside: avoid; }
+.issue > header { display: flex; flex-wrap: wrap; gap: .35rem .85rem; align-items: baseline; justify-content: space-between; }
+.issue > header h3 { margin: 0; }
+.evidence { margin: .75rem 0 .15rem; display: grid; gap: .45rem; }
+.evidence dt { font-weight: 720; margin-top: .35rem; }
+.evidence dd { margin: -.2rem 0 .3rem; }
+.sources { margin: .65rem 0 0; font-size: .92rem; color: var(--muted); }
+.sources a { display: inline-block; max-width: 100%; margin-right: .65rem; }
+details { background: var(--white); border: 1px solid var(--line); border-radius: 10px; padding: .05rem 1rem .1rem; }
+summary { cursor: pointer; padding: .7rem 0; font-weight: 720; min-height: 44px; }
+details[open] summary { border-bottom: 1px solid var(--line); }
+.table-wrap { overflow-x: auto; margin: .9rem 0; background: var(--white); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; text-align: left; width: 100%; }
+caption { font-weight: 700; text-align: left; padding: .68rem .85rem; }
+th, td { padding: .62rem .85rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+thead { background: #edf2e9; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+td.amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.doc-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: .7rem; }
+.doc-list a { text-decoration: underline; font-weight: 680; }
+.doc-list p { margin-bottom: 0; font-size: .92rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .85rem; }
+.calculator { margin: 1.1rem 0; }
+.calculator fieldset { min-inline-size: 0; padding: 0; margin: .55rem 0 .85rem; border: 0; }
+.calculator legend { font-weight: 740; }
+.field-row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: .55rem .8rem; }
+.field-row label { display: block; color: var(--muted); font-size: .91rem; }
+.field-wide { grid-column: 1 / -1; }
+.calculator input { display: block; width: 100%; border: 1px solid #869a8c; border-radius: 7px; padding: .4rem .55rem; min-height: 44px; color: var(--ink); margin: .2rem 0; }
+.calculator input[aria-invalid="true"] { border: 2px solid var(--urgent); }
+.calc-result { min-height: 2.5rem; background: var(--green); border-radius: 9px; padding: .68rem .85rem; margin-top: 1rem; }
+.calc-result ul { margin-block: .25rem; }
+.number { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.foot { color: var(--muted); padding-block: 1.25rem 2.2rem; font-size: .9rem; }
+.foot p { margin-bottom: .3rem; }
+@media (max-width: 640px) {
+  .mastbar { padding-block: .55rem; }
+  .section-nav { column-gap: .8rem; }
+  .section-nav a { margin-right: .3rem; }
+  th, td { padding: .5rem .65rem; }
+  .field-row { grid-template-columns: 1fr; }
+}
+@media print {
+  :root { background: white; color: black; font-size: 10.5pt; }
+  .wrap { max-width: none; padding-inline: 0; }
+  .section { padding-block: 1.1rem; }
+  .hero { padding-block: 1rem; }
+  .hero h1 { max-width: none; font-size: 28pt; }
+  .band, .skip, .lang, .actions, .calculator { display: none !important; }
+  .panel, .stat, .issue, details { break-inside: avoid; }
+  .table-wrap { overflow: visible; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#cz">Přeskočit na obsah</a>
+<header class="masthead"><div class="wrap mastbar">
+    <span class="site-name">Gotthardská č.p. 25</span>
+    <nav class="lang" aria-label="Jazyk / Язык">
+      <a href="#cz" data-lang="cs" lang="cs" aria-current="true">Česky</a>
+      <a href="#ru" data-lang="ru" lang="ru">По-русски</a>
+    </nav>
+  </div></header><main><div id="cz" class="edition" lang="cs" data-page-lang="cs" tabindex="-1">
+        <div class="wrap hero"><div class="meta">Stav k 26. listopadu 2026</div><h1>Prověření správy domu a účetnictví</h1><p>Podklady pro výbor SVJ a správce domu k ověření účetnictví, rozhodování a oprav. U každého bodu je uveden podklad a výstup, který lze předložit vlastníkům.</p>
+          <div class="actions"><a class="button primary" href="#cz-findings">Zjištění</a><a class="button" href="#cz-plan">Postup a termíny</a></div>
+        </div>
+        <nav class="band" aria-label="Obsah"><div class="wrap section-nav"><a href="#cz-findings">Zjištění</a><a href="#cz-plan">Postup a termíny</a><a href="#cz-sources">Doklady a předpisy</a></div></nav>
+        <div class="wrap">
+          <section class="section" id="cz-findings"><h2>Co porovnat a doložit</h2>
+            <ul class="issue-index"><li><a href="#cz-finding-permit">Zábor ulice a lešení</a></li><li><a href="#cz-finding-accounts">Účetní závěrky ve sbírce listin</a></li><li><a href="#cz-finding-handover">Předání evidence mezi správci</a></li><li><a href="#cz-finding-services">Vyúčtování služeb za rok 2025</a></li><li><a href="#cz-finding-procedure">Hlasování a podklady pro rozhodnutí</a></li><li><a href="#cz-finding-procurement">Výběr dodavatelů a propojené firmy</a></li><li><a href="#cz-finding-unit-prices">Srovnání jednotkových cen střechy a lešení</a></li></ul>
+            <div class="flow"><article class="issue" id="cz-finding-permit">
+        <header><h3>Zábor ulice a lešení</h3><span class="chip ">Stav v dokladu</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Nájemní smlouva TSK č. 2/26/1266/240 vymezuje zábor pro lešení, staveniště a výtah od 24. 8. do 24. 11. 2026. Smluvních 133 920 Kč odpovídá 96 m² × 93 dnů × 15 Kč. Sazba souhlasí s tarifem TSK mimo pražskou památkovou rezervaci.</dd><dt>Požadovaný výstup</dt><dd>Sdělte datum skutečného ukončení záboru. Pokud zábor pokračoval po 24. 11., doložte navazující povolení a prodloužení nájmu. Určete, kdo ověřil termíny a kdo případná prodloužení hradí.</dd></dl>
+        <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Registr smluv · zveřejněná smlouva</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">Originál PDF, čl. II a příloha k době nájmu</a> <a href="https://www.tsk-praha.cz/caste-dotazy/stavebni-zabor-bez-vykopu/" target="_blank" rel="noopener noreferrer">Tarif TSK</a> <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Zákon o pozemních komunikacích · § 25</a></p>
+      </article><article class="issue" id="cz-finding-accounts">
+        <header><h3>Účetní závěrky ve sbírce listin</h3><span class="chip ">Stav v dokladu</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ke dni kontroly 26. 11. 2026 nebyla mezi šesti zveřejněnými položkami v oddílu S 10130/MSPH identifikována účetní závěrka. Zákon o účetnictví stanoví u účetních jednotek zapsaných ve veřejném rejstříku povinnost zveřejnění. Pro kalendářní rok 2025 je obecná nejzazší lhůta 31. 12. 2026.</dd><dt>Požadovaný výstup</dt><dd>Předložte přehled po letech. U každé závěrky uveďte sestavení, předložení shromáždění, schválení a uložení do sbírky listin. Doložte podání soudu nebo stanovte termín doplnění. U starších let ověřte povinnost podle tehdy účinného znění.</dd></dl>
+        <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin · S 10130/MSPH</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Zákon o účetnictví · § 21a</a> <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Výklad Finanční správy</a></p>
+      </article><article class="issue" id="cz-finding-handover">
+        <header><h3>Předání evidence mezi správci</h3><span class="chip gray">K ověření</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Web SVJ má samostatné sekce pro zápisy, předpisy a vyúčtování. Tyto sekce spolu s bankovními doklady a evidencí bývalých správců dávají výboru a AVEMA výchozí materiál pro kontrolu. Pověření správce nemění odpovědnost SVJ za vedení účetnictví podle § 5 odst. 2.</dd><dt>Požadovaný výstup</dt><dd>Předložte předávací protokoly a seznam převzatých souborů, záloh a scházejících dokladů. Pro každý výpadek určete období, zdroj náhradního podkladu, odpovědnou osobu a termín. U řádně požadovaných dokladů nabídněte vlastníkům nahlížení a pořízení kopií podle § 1179.</dd></dl>
+        <p class="sources"><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Web SVJ</a> <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Zápisy SVJ · vstup pro vlastníky</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Zákon o účetnictví · §§ 5, 8 a 31</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník · § 1179</a></p>
+      </article><article class="issue" id="cz-finding-services">
+        <header><h3>Vyúčtování služeb za rok 2025</h3><span class="chip gray">K ověření</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Je-li zúčtovacím obdobím kalendářní rok, zákonný termín pro doručení vyúčtování služeb podle § 7 odst. 1 připadá na 30. 4. 2026. Pro konkrétní případ je třeba ověřit datum a způsob doručení.</dd><dt>Požadovaný výstup</dt><dd>Uveďte počet sestavených a doručených vyúčtování, data prokazatelného doručení a harmonogram oprav. Při ověření oddělte skutečně přijaté zálohy na služby, příspěvky na správu, dlouhodobé zálohy a cílené příspěvky. Výsledky pro celý dům zveřejněte v souhrnu.</dd></dl>
+        <p class="sources"><a href="https://e-sbirka.gov.cz/sb/2013/67" target="_blank" rel="noopener noreferrer">Zákon o službách · §§ 7–8</a> <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Znění a metodika MMR</a></p>
+      </article><article class="issue" id="cz-finding-procedure">
+        <header><h3>Hlasování a podklady pro rozhodnutí</h3><span class="chip gray">K ověření</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Podle čl. III.5 stanov se členové vyrozumívají nejméně 15 dnů před shromážděním a obdrží podklady nebo údaj, kde jsou k dispozici. Čl. III.14 stanoví 20 dnů od odeslání návrhu pro rozhodování mimo zasedání.</dd><dt>Požadovaný výstup</dt><dd>Ke každému prověřovanému rozhodnutí uveďte úplné znění návrhu, datum odeslání, způsob zpřístupnění podkladů, podíly a součet platných hlasů. Doložte použitou většinu. U projektu střechy připojte podepsanou smlouvu, dodatky, rozpis ceny, čerpání úvěru a přehled plateb.</dd></dl>
+        <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Stanovy ve sbírce listin · čl. III.5, III.10 a III.14</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník · §§ 1206–1214</a></p>
+      </article><article class="issue" id="cz-finding-procurement">
+        <header><h3>Výběr dodavatelů a propojené firmy</h3><span class="chip ">Stav v dokladu</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ve veřejném rejstříku mají Zdravá střecha (24519928) a Závady střech Praha (08645191) k 10. 5. 2026 stejného jednatele a jediného společníka. U JiViŠ (26750805) a AMONTA Group (05950325) jsou k 5. 3. 2025 stejní dva jednatelé a stejní dva společníci, každý s 50 % v obou společnostech.</dd><dt>Požadovaný výstup</dt><dd>Potvrďte IČO všech skutečně oslovených firem, kdo je doporučil a jak bylo při srovnání zohledněno případné propojení. Uveďte schvalovatele a postup pro případ oznámeného obchodního nebo jiného zájmu člena výboru, správce či vlastníka zapojeného do výběru.</dd></dl>
+        <p class="sources"><a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=24519928" target="_blank" rel="noopener noreferrer">Rejstřík Zdravá střecha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=08645191" target="_blank" rel="noopener noreferrer">Rejstřík Závady střech Praha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=26750805" target="_blank" rel="noopener noreferrer">Rejstřík JiViŠ</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=05950325" target="_blank" rel="noopener noreferrer">Rejstřík AMONTA</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník · §§ 159 a 1179</a></p>
+      </article><article class="issue" id="cz-finding-unit-prices">
+        <header><h3>Srovnání jednotkových cen střechy a lešení</h3><span class="chip gray">K ověření</span></header>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ve smluvních rozpočtech z roku 2025 vychází montáž, demontáž a základní použití lešení bez dopravy, sítí a průchodu na 267,30 Kč/m² za dva měsíce v Hostavicích (s podlahami do 30 m) a 143,34 Kč/m² za 61 dnů v Hadovité (lehké lešení bez podlah do 10 m). Jde o odlišné konstrukce. Stavitelství Dostál uvádí pro pokládku bobrovky v památkové zóně mimo Prahu orientačně 500–800 Kč/m² v roce 2026. Sazby jsou bez DPH.</dd><dt>Požadovaný výstup</dt><dd>Zpřístupněte položkový výkaz a předložte srovnání na stejný rozsah, zejména u pokládky a přířezů bobrovky, montáže a délky pronájmu lešení, výtahu a výměny oken. U nájmu ulice a místního poplatku doložte samostatné výpočty a úhrady.</dd></dl>
+        <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/soubor/40621228/SoD0257_2025_SMP14_1050.pdf" target="_blank" rel="noopener noreferrer">Hostavice · rozpočet, pol. 23–25</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/42240701/Smlouva_SML_2025_1409_OSIO.pdf" target="_blank" rel="noopener noreferrer">Hadovitá · rozpočet, pol. 6–8</a> <a href="https://www.strechy-na-klic.cz/blog/strecha-v-pamatkove-zone/" target="_blank" rel="noopener noreferrer">Orientační ceny pokrývače, 2026</a> <a href="https://praha6.cz/potrebuji-vyresit/prihlaseni-k-mistnimu-poplatku-za-uzivani-verejneho-prostranstvi-0400-006_8246.html" target="_blank" rel="noopener noreferrer">Praha 6 · místní poplatek</a></p>
+      </article></div>
+          </section>
+          <section class="section" id="cz-plan"><h2>Jak postupovat a kdy odpovědět</h2>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Jak postupovat a kdy odpovědět">
+              <table><thead><tr><th scope="col">Kdy</th><th scope="col">Kdo</th><th scope="col">Výstup</th></tr></thead><tbody><tr><th scope="row">Do 5 pracovních dnů</th><td>Výbor a správce</td><td>Potvrdit stav záboru a určit koordinátora. Obě lhůty v této žádosti počítáme od doručení.</td></tr><tr><th scope="row">Do 15 dnů</th><td>Výbor s AVEMA</td><td>Odpovědět bod po bodu. U otevřených bodů stanovit odpovědnou osobu, doklad, termín, způsob nahlížení a datum první aktualizace.</td></tr><tr><th scope="row">Souhrn k jednomu datu</th><td>Správce připraví, výbor ověří</td><td>Odsouhlasit banku, tvorbu a čerpání fondu, pohledávky a závazky podle splatnosti, stav vyúčtování, plnění rozpočtu, faktury a čerpání úvěru. U částek uvést zdroj a stav ověření.</td></tr></tbody></table>
+            </div>
+            <p class="measure">Prosíme, odlište potvrzené údaje, otevřené rozdíly a provedené opravy. Vlastníkům poskytněte souhrnné výsledky. Individuální evidenci plateb vyřizujte přímo s dotčeným vlastníkem.</p>
+          </section>
+          <section class="section" id="cz-sources"><h2>Doklady a předpisy</h2><ul><li><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Smlouva TSK v registru</a> · <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">Příloha PDF</a></li><li><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin SVJ</a> · <a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Stanovy SVJ ve sbírce listin</a></li><li><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Web SVJ</a> · <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Archiv zápisů pro vlastníky</a></li><li><a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Zákon o účetnictví</a> · <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Výklad Finanční správy</a></li><li><a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník</a> · <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Zákon o službách a podklady MMR</a> · <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Zákon o pozemních komunikacích</a></li></ul></section>
+        </div>
+      <footer class="wrap foot"><p>Podklady k věcné odpovědi výboru a správce domu.</p></footer>
+    </div>
+<div id="ru" class="edition" lang="ru" data-page-lang="ru" tabindex="-1">
+        <div class="wrap hero"><div class="meta">На 26 ноября 2026 года</div><h1>Сверка управления домом и бухгалтерии</h1><p>Материалы для правления SVJ и управляющей компании по учёту, решениям и ремонту. По каждому вопросу приведены документ и результат, который можно предоставить собственникам.</p>
+          <div class="actions"><a class="button primary" href="#ru-findings">Что нашли</a><a class="button" href="#ru-plan">Порядок и сроки</a></div>
+        </div>
+        <nav class="band" aria-label="Разделы"><div class="wrap section-nav"><a href="#ru-findings">Что нашли</a><a href="#ru-plan">Порядок и сроки</a><a href="#ru-sources">Документы и нормы</a></div></nav>
+        <div class="wrap">
+          <section class="section" id="ru-findings"><h2>Что сопоставить и подтвердить</h2>
+            <ul class="issue-index"><li><a href="#ru-finding-permit">Занятие улицы и леса</a></li><li><a href="#ru-finding-accounts">Отчётность в Sbírka listin</a></li><li><a href="#ru-finding-handover">Передача учёта между управляющими</a></li><li><a href="#ru-finding-services">Расчёты за услуги за 2025 год</a></li><li><a href="#ru-finding-procedure">Голосования и материалы к решениям</a></li><li><a href="#ru-finding-procurement">Выбор поставщиков и связь между компаниями</a></li><li><a href="#ru-finding-unit-prices">Сравнение ставок на кровлю и леса</a></li></ul>
+            <div class="flow"><article class="issue" id="ru-finding-permit">
+        <header><h3>Занятие улицы и леса</h3><span class="chip ">Данные документа</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>Договор TSK № 2/26/1266/240 определяет период занятия улицы под леса, площадку и подъёмник с 24.08 по 24.11.2026. Сумма 133 920 Kč равна 96 м² × 93 дня × 15 Kč. Ставка совпадает с тарифом TSK за пределами Пражского исторического заповедника.</dd><dt>Что просим предоставить</dt><dd>Сообщите фактическую дату освобождения улицы. Если работы занимали улицу после 24.11, предоставьте новое разрешение и продление аренды. Укажите, кто сверял сроки и за чей счёт возможное продление.</dd></dl>
+        <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Реестр договоров · опубликованная запись</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">Оригинал PDF, ст. II и приложение о сроке</a> <a href="https://www.tsk-praha.cz/caste-dotazy/stavebni-zabor-bez-vykopu/" target="_blank" rel="noopener noreferrer">Тариф TSK</a> <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Закон о дорогах · § 25</a></p>
+      </article><article class="issue" id="ru-finding-accounts">
+        <header><h3>Отчётность в Sbírka listin</h3><span class="chip ">Данные документа</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>На дату сверки, 26.11.2026, среди шести опубликованных позиций дела S 10130/MSPH не выявлена бухгалтерская отчётность. Закон требует её публикации от организаций, внесённых в публичный реестр. За календарный 2025 год общий предельный срок — 31.12.2026.</dd><dt>Что просим предоставить</dt><dd>Дайте перечень по годам с датами составления, передачи на собрание, утверждения и подачи в реестр. Приложите подтверждения суда или укажите сроки восполнения. По ранним годам проверьте действовавшие тогда требования.</dd></dl>
+        <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin · S 10130/MSPH</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Закон о бухгалтерском учёте · § 21a</a> <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Разъяснение Finanční správa</a></p>
+      </article><article class="issue" id="ru-finding-handover">
+        <header><h3>Передача учёта между управляющими</h3><span class="chip gray">Нужна проверка</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>На сайте SVJ есть разделы протоколов, предписаний и расчётов. Вместе с банковскими выписками и учётом прежних управляющих это отправная точка для проверки. При передаче учёта управляющему за его ведение отвечает SVJ в силу § 5 ч. 2.</dd><dt>Что просим предоставить</dt><dd>Предоставьте акты передачи, перечень файлов и резервных копий и список недостающих документов. Для каждого пробела укажите период, где восстановить данные, ответственного и срок. По запросам собственников предложите ознакомиться с документами и сделать копии по § 1179.</dd></dl>
+        <p class="sources"><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Сайт SVJ</a> <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Архив протоколов · вход для собственников</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Закон о бухгалтерии · §§ 5, 8 и 31</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс · § 1179</a></p>
+      </article><article class="issue" id="ru-finding-services">
+        <header><h3>Расчёты за услуги за 2025 год</h3><span class="chip gray">Нужна проверка</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>Если расчётный период совпадает с календарным годом, срок доставки по § 7 ч. 1 приходился на 30.04.2026. Для вывода о конкретном случае нужны дата и способ доставки.</dd><dt>Что просим предоставить</dt><dd>Сообщите число составленных и вручённых расчётов, даты подтверждённой доставки и срок исправлений. При проверке отдельно учтите фактически полученные авансы за услуги, взносы на управление, долгосрочные и целевые взносы. По дому предоставьте совокупный итог.</dd></dl>
+        <p class="sources"><a href="https://e-sbirka.gov.cz/sb/2013/67" target="_blank" rel="noopener noreferrer">Закон об услугах · §§ 7–8</a> <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Текст закона и методика MMR</a></p>
+      </article><article class="issue" id="ru-finding-procedure">
+        <header><h3>Голосования и материалы к решениям</h3><span class="chip gray">Нужна проверка</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>Статья III.5 устава требует уведомить членов письменно минимум за 15 дней до собрания и дать материалы либо указать, где с ними ознакомиться. Статья III.14 предусматривает 20 дней с даты отправки предложения при заочном голосовании.</dd><dt>Что просим предоставить</dt><dd>Для каждого проверяемого решения дайте полный текст, дату отправки, сведения о доступе к материалам, доли и подсчёт действительных голосов. Укажите, какое большинство требовалось. По кровле приложите подписанный договор, допсоглашения, детализацию цены, данные о выдаче кредита и реестр платежей.</dd></dl>
+        <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Устав в реестре · ст. III.5, III.10 и III.14</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс · §§ 1206–1214</a></p>
+      </article><article class="issue" id="ru-finding-procurement">
+        <header><h3>Выбор поставщиков и связь между компаниями</h3><span class="chip ">Данные документа</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>В публичном реестре у Zdravá střecha (24519928) и Závady střech Praha (08645191) на 10.05.2026 указан один и тот же директор и единственный участник. У JiViŠ (26750805) и AMONTA Group (05950325) на 05.03.2025 были одни и те же два директора и участника, у каждого по 50 % в обеих компаниях.</dd><dt>Что просим предоставить</dt><dd>Подтвердите IČO всех приглашённых поставщиков, укажите, кто их рекомендовал и как учитывалась возможная связь при сравнении предложений. Сообщите, кто утверждал выбор и какой порядок применяется, если член правления, управляющая компания или участвующий в выборе собственник заявили о деловом или ином интересе.</dd></dl>
+        <p class="sources"><a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=24519928" target="_blank" rel="noopener noreferrer">Реестр Zdravá střecha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=08645191" target="_blank" rel="noopener noreferrer">Реестр Závady střech Praha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=26750805" target="_blank" rel="noopener noreferrer">Реестр JiViŠ</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=05950325" target="_blank" rel="noopener noreferrer">Реестр AMONTA</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс · §§ 159 и 1179</a></p>
+      </article><article class="issue" id="ru-finding-unit-prices">
+        <header><h3>Сравнение ставок на кровлю и леса</h3><span class="chip gray">Нужна проверка</span></header>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>В договорных сметах 2025 года монтаж, демонтаж и базовая аренда лесов без доставки, сеток и прохода составляют 267,30 Kč/м² за два месяца в Hostavice (с настилами, до 30 м) и 143,34 Kč/м² за 61 день на Hadovitá (лёгкие, без настилов, до 10 м). Конструкции различаются. Stavitelství Dostál приводит на 2026 год ориентир 500–800 Kč/м² за укладку Bobrovka в охранной зоне вне Праги. Ставки без НДС.</dd><dt>Что просим предоставить</dt><dd>Дайте построчную смету и сравнение на одинаковый объём. Просим проверить укладку и подрезку Bobrovka, монтаж и срок аренды лесов, подъёмник и замену окон. По аренде улицы и местному сбору представьте раздельные расчёты и подтверждение оплаты.</dd></dl>
+        <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/soubor/40621228/SoD0257_2025_SMP14_1050.pdf" target="_blank" rel="noopener noreferrer">Hostavice · позиции 23–25</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/42240701/Smlouva_SML_2025_1409_OSIO.pdf" target="_blank" rel="noopener noreferrer">Hadovitá · позиции 6–8</a> <a href="https://www.strechy-na-klic.cz/blog/strecha-v-pamatkove-zone/" target="_blank" rel="noopener noreferrer">Ориентир кровельщика, 2026</a> <a href="https://praha6.cz/potrebuji-vyresit/prihlaseni-k-mistnimu-poplatku-za-uzivani-verejneho-prostranstvi-0400-006_8246.html" target="_blank" rel="noopener noreferrer">Praha 6 · местный сбор</a></p>
+      </article></div>
+          </section>
+          <section class="section" id="ru-plan"><h2>Порядок сверки и сроки ответа</h2>
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Порядок сверки и сроки ответа">
+              <table><thead><tr><th scope="col">Когда</th><th scope="col">Кто</th><th scope="col">Результат</th></tr></thead><tbody><tr><th scope="row">В течение 5 рабочих дней</th><td>Правление и управляющая компания</td><td>Подтвердить состояние участка улицы и назначить координатора. Оба предложенных срока считаются со дня получения обращения.</td></tr><tr><th scope="row">В течение 15 дней</th><td>Правление с AVEMA</td><td>Ответить по пунктам. По открытым вопросам указать ответственного, документ, срок, способ ознакомиться и дату первого отчёта.</td></tr><tr><th scope="row">Сводка на одну дату</th><td>Управляющая готовит, правление проверяет</td><td>Сверить банк, поступления и расходы фонда, дебиторку и обязательства по срокам, расчёты за услуги, исполнение бюджета, счета и выдачу кредита. По суммам указать источник и статус проверки.</td></tr></tbody></table>
+            </div>
+            <p class="measure">Просим обозначить подтверждённые цифры, открытые расхождения и внесённые исправления. Для собственников подготовьте общую сводку. Карточку платежей передавайте соответствующему собственнику.</p>
+          </section>
+          <section class="section" id="ru-sources"><h2>Документы и нормы</h2><ul><li><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Договор TSK в реестре</a> · <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">PDF договора с приложениями</a></li><li><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin SVJ</a> · <a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Устав SVJ в реестре</a></li><li><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Сайт SVJ</a> · <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Архив протоколов для собственников</a></li><li><a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Закон о бухгалтерском учёте</a> · <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Разъяснение Finanční správa</a></li><li><a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс</a> · <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Закон об услугах и документы MMR</a> · <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Закон о дорогах</a></li></ul></section>
+        </div>
+      <footer class="wrap foot"><p>Материалы для предметного ответа правления и управляющей компании.</p></footer>
+    </div></main>
+<script>const languageLinks = document.querySelectorAll('[data-lang]');
+const languagePages = document.querySelectorAll('[data-page-lang]');
+const protectedEdition = document.documentElement.hasAttribute('data-protected-edition');
+const originalKey = protectedEdition ? new URLSearchParams(location.hash.slice(1)).get('k') : null;
+
+function currentSection() {
+  const fragment = location.hash.slice(1);
+  return protectedEdition ? new URLSearchParams(fragment).get('s') || '' : fragment;
+}
+
+function sectionLink(id) {
+  if (!protectedEdition) return '#' + id;
+  return '#' + new URLSearchParams({ k: originalKey, s: id }).toString();
+}
+
+if (protectedEdition) {
+  for (const link of document.querySelectorAll('a[href^="#"]')) {
+    link.setAttribute('href', sectionLink(link.getAttribute('href').slice(1)));
+  }
+}
+
+function alignLanguageWithLocation(id) {
+  if (languagePages.length === 0) return;
+  const language = /^ru(?:-|$)/.test(id) ? 'ru' : 'cs';
+  document.documentElement.lang = language;
+  languagePages.forEach(page => {
+    page.hidden = page.dataset.pageLang !== language;
+  });
+  languageLinks.forEach(link => {
+    if (link.dataset.lang === language) link.setAttribute('aria-current', 'true');
+    else link.removeAttribute('aria-current');
+  });
+  const skip = document.querySelector('.skip');
+  skip.setAttribute('href', sectionLink(language === 'ru' ? 'ru' : 'cz'));
+  skip.textContent = language === 'ru' ? 'К содержанию' : 'Přeskočit na obsah';
+}
+
+function showSection(id, moveFocus) {
+  alignLanguageWithLocation(id);
+  const target = document.getElementById(id);
+  if (!target) return;
+  if (moveFocus) {
+    const heading = target.querySelector('h1, h2, h3') || target;
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+  }
+  target.scrollIntoView({ block: 'start' });
+}
+
+const initialSection = currentSection();
+alignLanguageWithLocation(initialSection);
+if (initialSection) requestAnimationFrame(() => showSection(currentSection(), false));
+window.addEventListener('hashchange', () => {
+  if (protectedEdition && new URLSearchParams(location.hash.slice(1)).get('k') !== originalKey) {
+    location.reload();
+    return;
+  }
+  const id = currentSection();
+  showSection(id, true);
+  if (!id && protectedEdition) window.scrollTo(0, 0);
+});
+
+if (protectedEdition) {
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    if (link.getAttribute('href') === location.hash) showSection(currentSection(), true);
+  });
+}
+
+const calculator = document.querySelector('#calculator');
+if (calculator) {
+  const fields = [...calculator.querySelectorAll('input')];
+  const output = calculator.querySelector('#estimate-result');
+  const example = [20000, 70, 10000, 60, 40000, 30, 25000, 20000, 30];
+  const currency = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'CZK' });
+
+  function calculate() {
+    let invalid = false;
+    const values = fields.map(field => {
+      const input = field.value.trim();
+      const clean = input.replace(/[ \u00a0\u202f]/g, '').replace(',', '.');
+      const amount = clean === '' ? 0 : Number(clean);
+      const valid = /^(?:(?:\d+|\d{1,3}(?:[ \u00a0\u202f]\d{3})+)(?:[,.]\d{1,2})?)?$/.test(input)
+        && Number.isSafeInteger(Math.round(amount * 100)) && (field.dataset.percent !== 'yes' || amount <= 100);
+      if (valid) {
+        field.removeAttribute('aria-invalid');
+      } else {
+        field.setAttribute('aria-invalid', 'true');
+        invalid = true;
+      }
+      return amount;
+    });
+    if (invalid) {
+      output.textContent = 'Проверьте выделенные поля. Введите неотрицательные суммы и вероятности от 0 до 100 % с точностью до двух знаков.';
+      return;
+    }
+    if (fields.every(field => field.value.trim() === '')) {
+      output.textContent = 'Введите собственные оценки или откройте условный пример.';
+      return;
+    }
+    const [avoided, avoidedChance, refund, refundChance, saved, savedChance, fees, adverse, adverseChance] = values;
+    const expectedBenefit = (avoided * avoidedChance + refund * refundChance + saved * savedChance) / 100;
+    const expectedAdverse = adverse * adverseChance / 100;
+    const expectedNet = expectedBenefit - expectedAdverse - fees;
+    const lines = [
+      ['Ожидаемая денежная выгода до расходов', expectedBenefit],
+      ['Ожидаемые расходы другой стороны', expectedAdverse],
+      ['Ожидаемый результат после расходов', expectedNet],
+      ['Максимальный фиксированный бюджет при этих оценках', Math.max(0, expectedBenefit - expectedAdverse)],
+      ['Если выгоды нет и взысканы все указанные расходы', -(fees + adverse)]
+    ];
+    const list = document.createElement('ul');
+    for (const [label, value] of lines) {
+      const item = document.createElement('li');
+      const amount = document.createElement('strong');
+      amount.className = 'number';
+      amount.textContent = currency.format(value);
+      item.append(label + ' — ', amount);
+      list.append(item);
+    }
+    output.replaceChildren(list);
+  }
+
+  calculator.addEventListener('submit', event => {
+    event.preventDefault();
+    calculate();
+    output.focus();
+  });
+  calculator.querySelector('[data-example]').addEventListener('click', () => {
+    fields.forEach((field, index) => { field.value = String(example[index]); });
+    calculate();
+    output.focus();
+  });
+  calculator.addEventListener('reset', () => requestAnimationFrame(calculate));
+  fields.forEach(field => field.addEventListener('input', () => field.removeAttribute('aria-invalid')));
+}
+
+let printDetails = [];
+window.addEventListener('beforeprint', () => {
+  printDetails = [...document.querySelectorAll('details:not([open])')];
+  printDetails.forEach(detail => { detail.open = true; });
+});
+window.addEventListener('afterprint', () => {
+  printDetails.forEach(detail => { detail.open = false; });
+  printDetails = [];
+});
+</script>
+</body>
+</html>
