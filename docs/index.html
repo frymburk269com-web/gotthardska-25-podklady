@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-AEX9aFM98rBwjaOkOTAuf6UMdhk8UYtQX4o2ermj62I='; script-src 'sha256-/KNR8TgKjoQnoWVqyHRUaspOyeeoZJe69P4+gIXTYKk='; base-uri 'none'; form-action 'none'">
-  <title>Gotthardská · Podklady pro výbor a správce</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-OVRUmrrAiK9IkfeowIAkHITlfVxHYK56sB7Q2Lx8WcA='; script-src 'sha256-mxByJDDBHFposPETdlP3vSVHhyB+DtRsrmcbelOFeQ8='; base-uri 'none'; form-action 'none'">
+  <title>Gotthardská · Podklady pro vlastníky</title>
   <meta name="description" content="Prověření správy domu a účetnictví. Podklady a otázky pro výbor a správce.">
   <style>:root {
   color-scheme: light;
@@ -149,17 +149,6 @@ td.amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .doc-list a { text-decoration: underline; font-weight: 680; }
 .doc-list p { margin-bottom: 0; font-size: .92rem; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .85rem; }
-.calculator { margin: 1.1rem 0; }
-.calculator fieldset { min-inline-size: 0; padding: 0; margin: .55rem 0 .85rem; border: 0; }
-.calculator legend { font-weight: 740; }
-.field-row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: .55rem .8rem; }
-.field-row label { display: block; color: var(--muted); font-size: .91rem; }
-.field-wide { grid-column: 1 / -1; }
-.calculator input { display: block; width: 100%; border: 1px solid #869a8c; border-radius: 7px; padding: .4rem .55rem; min-height: 44px; color: var(--ink); margin: .2rem 0; }
-.calculator input[aria-invalid="true"] { border: 2px solid var(--urgent); }
-.calc-result { min-height: 2.5rem; background: var(--green); border-radius: 9px; padding: .68rem .85rem; margin-top: 1rem; }
-.calc-result ul { margin-block: .25rem; }
-.number { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .foot { color: var(--muted); padding-block: 1.25rem 2.2rem; font-size: .9rem; }
 .foot p { margin-bottom: .3rem; }
 @media (max-width: 640px) {
@@ -167,7 +156,6 @@ td.amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .section-nav { column-gap: .8rem; }
   .section-nav a { margin-right: .3rem; }
   th, td { padding: .5rem .65rem; }
-  .field-row { grid-template-columns: 1fr; }
 }
 @media print {
   :root { background: white; color: black; font-size: 10.5pt; }
@@ -175,7 +163,7 @@ td.amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
   .section { padding-block: 1.1rem; }
   .hero { padding-block: 1rem; }
   .hero h1 { max-width: none; font-size: 28pt; }
-  .band, .skip, .lang, .actions, .calculator { display: none !important; }
+  .band, .skip, .lang, .actions { display: none !important; }
   .panel, .stat, .issue, details { break-inside: avoid; }
   .table-wrap { overflow: visible; }
   a { color: inherit; }
@@ -191,116 +179,108 @@ td.amount { font-variant-numeric: tabular-nums; white-space: nowrap; }
       <a href="#ru" data-lang="ru" lang="ru">По-русски</a>
     </nav>
   </div></header><main><div id="cz" class="edition" lang="cs" data-page-lang="cs" tabindex="-1">
-        <div class="wrap hero"><div class="meta">Stav k 26. listopadu 2026</div><h1>Prověření správy domu a účetnictví</h1><p>Podklady pro výbor SVJ a správce domu k ověření účetnictví, rozhodování a oprav. U každého bodu je uveden podklad a výstup, který lze předložit vlastníkům.</p>
-          <div class="actions"><a class="button primary" href="#cz-findings">Zjištění</a><a class="button" href="#cz-plan">Postup a termíny</a></div>
+        <div class="wrap hero"><div class="meta">Stav k 26. listopadu 2026</div><h1>Co si mohou vlastníci ověřit</h1><p>Podklady ukazují, co shromáždění schválilo, jak se změnila cena střechy a u kterých výdajů je ještě třeba doložit faktury nebo úhrady. Vlastníci je mohou využít ke společnému dotazu na výbor.</p>
+          <div class="actions"><a class="button primary" href="#cz-findings">Zjištění</a><a class="button" href="#cz-plan">Jak postupovat společně</a></div>
         </div>
-        <nav class="band" aria-label="Obsah"><div class="wrap section-nav"><a href="#cz-findings">Zjištění</a><a href="#cz-plan">Postup a termíny</a><a href="#cz-sources">Doklady a předpisy</a></div></nav>
+        <nav class="band" aria-label="Obsah"><div class="wrap section-nav"><a href="#cz-findings">Zjištění</a><a href="#cz-plan">Jak postupovat společně</a><a href="#cz-sources">Doklady a předpisy</a></div></nav>
         <div class="wrap">
           <section class="section" id="cz-findings"><h2>Co porovnat a doložit</h2>
             <ul class="issue-index"><li><a href="#cz-finding-permit">Zábor ulice a lešení</a></li><li><a href="#cz-finding-accounts">Účetní závěrky ve sbírce listin</a></li><li><a href="#cz-finding-handover">Předání evidence mezi správci</a></li><li><a href="#cz-finding-services">Vyúčtování služeb za rok 2025</a></li><li><a href="#cz-finding-procedure">Hlasování a podklady pro rozhodnutí</a></li><li><a href="#cz-finding-procurement">Výběr dodavatelů a propojené firmy</a></li><li><a href="#cz-finding-unit-prices">Srovnání jednotkových cen střechy a lešení</a></li><li><a href="#cz-finding-lift">Výtah GEDA v technické specifikaci a rozpočtech</a></li><li><a href="#cz-finding-roof-totals">Červencová cena střechy a zářijový rozpočet oken</a></li></ul>
             <div class="flow"><article class="issue" id="cz-finding-permit">
         <header><h3>Zábor ulice a lešení</h3><span class="chip ">Stav v dokladu</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Nájemní smlouva TSK č. 2/26/1266/240 vymezuje zábor pro lešení, staveniště a výtah od 24. 8. do 24. 11. 2026. Smluvních 133 920 Kč odpovídá 96 m² × 93 dnů × 15 Kč. Sazba souhlasí s tarifem TSK mimo pražskou památkovou rezervaci.</dd><dt>Požadovaný výstup</dt><dd>Sdělte datum skutečného ukončení záboru. Pokud zábor pokračoval po 24. 11., doložte navazující povolení a prodloužení nájmu. Určete, kdo ověřil termíny a kdo případná prodloužení hradí.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Nájemní smlouva TSK č. 2/26/1266/240 vymezuje zábor pro lešení, staveniště a výtah od 24. 8. do 24. 11. 2026. Smluvních 133 920 Kč odpovídá 96 m² × 93 dnů × 15 Kč. Sazba souhlasí s tarifem TSK mimo pražskou památkovou rezervaci.</dd><dt>Co si vyžádat od výboru</dt><dd>Sdělte datum skutečného ukončení záboru. Pokud zábor pokračoval po 24. 11., doložte navazující povolení a prodloužení nájmu. Určete, kdo ověřil termíny a kdo případná prodloužení hradí.</dd></dl>
         <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Registr smluv · zveřejněná smlouva</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">Originál PDF, čl. II a příloha k době nájmu</a> <a href="https://www.tsk-praha.cz/caste-dotazy/stavebni-zabor-bez-vykopu/" target="_blank" rel="noopener noreferrer">Tarif TSK</a> <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Zákon o pozemních komunikacích · § 25</a></p>
       </article><article class="issue" id="cz-finding-accounts">
         <header><h3>Účetní závěrky ve sbírce listin</h3><span class="chip ">Stav v dokladu</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ke dni kontroly 26. 11. 2026 nebyla mezi šesti zveřejněnými položkami v oddílu S 10130/MSPH identifikována účetní závěrka. Zákon o účetnictví stanoví u účetních jednotek zapsaných ve veřejném rejstříku povinnost zveřejnění. Pro kalendářní rok 2025 je obecná nejzazší lhůta 31. 12. 2026.</dd><dt>Požadovaný výstup</dt><dd>Předložte přehled po letech. U každé závěrky uveďte sestavení, předložení shromáždění, schválení a uložení do sbírky listin. Doložte podání soudu nebo stanovte termín doplnění. U starších let ověřte povinnost podle tehdy účinného znění.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ke dni kontroly 26. 11. 2026 nebyla mezi šesti zveřejněnými položkami v oddílu S 10130/MSPH identifikována účetní závěrka. Zákon o účetnictví stanoví u účetních jednotek zapsaných ve veřejném rejstříku povinnost zveřejnění. Pro kalendářní rok 2025 je obecná nejzazší lhůta 31. 12. 2026.</dd><dt>Co si vyžádat od výboru</dt><dd>Předložte přehled po letech. U každé závěrky uveďte sestavení, předložení shromáždění, schválení a uložení do sbírky listin. Doložte podání soudu nebo stanovte termín doplnění. U starších let ověřte povinnost podle tehdy účinného znění.</dd></dl>
         <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin · S 10130/MSPH</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Zákon o účetnictví · § 21a</a> <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Výklad Finanční správy</a></p>
       </article><article class="issue" id="cz-finding-handover">
         <header><h3>Předání evidence mezi správci</h3><span class="chip gray">K ověření</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Web SVJ má samostatné sekce pro zápisy, předpisy a vyúčtování. Tyto sekce spolu s bankovními doklady a evidencí bývalých správců dávají výboru a AVEMA výchozí materiál pro kontrolu. Pověření správce nemění odpovědnost SVJ za vedení účetnictví podle § 5 odst. 2.</dd><dt>Požadovaný výstup</dt><dd>Předložte předávací protokoly a seznam převzatých souborů, záloh a scházejících dokladů. Pro každý výpadek určete období, zdroj náhradního podkladu, odpovědnou osobu a termín. U řádně požadovaných dokladů nabídněte vlastníkům nahlížení a pořízení kopií podle § 1179.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Web SVJ má samostatné sekce pro zápisy, předpisy a vyúčtování. Tyto sekce spolu s bankovními doklady a evidencí bývalých správců dávají výboru a AVEMA výchozí materiál pro kontrolu. Pověření správce nemění odpovědnost SVJ za vedení účetnictví podle § 5 odst. 2.</dd><dt>Co si vyžádat od výboru</dt><dd>Předložte předávací protokoly a seznam převzatých souborů, záloh a scházejících dokladů. Pro každý výpadek určete období, zdroj náhradního podkladu, odpovědnou osobu a termín. U řádně požadovaných dokladů nabídněte vlastníkům nahlížení a pořízení kopií podle § 1179.</dd></dl>
         <p class="sources"><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Web SVJ</a> <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Zápisy SVJ · vstup pro vlastníky</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Zákon o účetnictví · §§ 5, 8 a 31</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník · § 1179</a></p>
       </article><article class="issue" id="cz-finding-services">
         <header><h3>Vyúčtování služeb za rok 2025</h3><span class="chip gray">K ověření</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Je-li zúčtovacím obdobím kalendářní rok, zákonný termín pro doručení vyúčtování služeb podle § 7 odst. 1 připadá na 30. 4. 2026. Pro konkrétní případ je třeba ověřit datum a způsob doručení.</dd><dt>Požadovaný výstup</dt><dd>Uveďte počet sestavených a doručených vyúčtování, data prokazatelného doručení a harmonogram oprav. Při ověření oddělte skutečně přijaté zálohy na služby, příspěvky na správu, dlouhodobé zálohy a cílené příspěvky. Výsledky pro celý dům zveřejněte v souhrnu.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Je-li zúčtovacím obdobím kalendářní rok, zákonný termín pro doručení vyúčtování služeb podle § 7 odst. 1 připadá na 30. 4. 2026. Pro konkrétní případ je třeba ověřit datum a způsob doručení.</dd><dt>Co si vyžádat od výboru</dt><dd>Uveďte počet sestavených a doručených vyúčtování, data prokazatelného doručení a harmonogram oprav. Při ověření oddělte skutečně přijaté zálohy na služby, příspěvky na správu, dlouhodobé zálohy a cílené příspěvky. Výsledky pro celý dům zveřejněte v souhrnu.</dd></dl>
         <p class="sources"><a href="https://e-sbirka.gov.cz/sb/2013/67" target="_blank" rel="noopener noreferrer">Zákon o službách · §§ 7–8</a> <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Znění a metodika MMR</a></p>
       </article><article class="issue" id="cz-finding-procedure">
         <header><h3>Hlasování a podklady pro rozhodnutí</h3><span class="chip gray">K ověření</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Podle čl. III.5 stanov se členové vyrozumívají nejméně 15 dnů před shromážděním a obdrží podklady nebo údaj, kde jsou k dispozici. Čl. III.14 stanoví 20 dnů od odeslání návrhu pro rozhodování mimo zasedání.</dd><dt>Požadovaný výstup</dt><dd>Ke každému prověřovanému rozhodnutí uveďte úplné znění návrhu, datum odeslání, způsob zpřístupnění podkladů, podíly a součet platných hlasů. Doložte použitou většinu. U projektu střechy připojte podepsanou smlouvu, dodatky, rozpis ceny, čerpání úvěru a přehled plateb.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Podle čl. III.5 stanov se členové vyrozumívají nejméně 15 dnů před shromážděním a obdrží podklady nebo údaj, kde jsou k dispozici. Čl. III.14 stanoví 20 dnů od odeslání návrhu pro rozhodování mimo zasedání.</dd><dt>Co si vyžádat od výboru</dt><dd>Ke každému prověřovanému rozhodnutí uveďte úplné znění návrhu, datum odeslání, způsob zpřístupnění podkladů, podíly a součet platných hlasů. Doložte použitou většinu. U projektu střechy připojte podepsanou smlouvu, dodatky, rozpis ceny, čerpání úvěru a přehled plateb.</dd></dl>
         <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Stanovy ve sbírce listin · čl. III.5, III.10 a III.14</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník · §§ 1206–1214</a></p>
       </article><article class="issue" id="cz-finding-procurement">
         <header><h3>Výběr dodavatelů a propojené firmy</h3><span class="chip ">Stav v dokladu</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ve veřejném rejstříku mají Zdravá střecha (24519928) a Závady střech Praha (08645191) k 10. 5. 2026 stejného jednatele a jediného společníka. U JiViŠ (26750805) a AMONTA Group (05950325) jsou k 5. 3. 2025 stejní dva jednatelé a stejní dva společníci, každý s 50 % v obou společnostech.</dd><dt>Požadovaný výstup</dt><dd>Potvrďte IČO všech skutečně oslovených firem, kdo je doporučil a jak bylo při srovnání zohledněno případné propojení. Uveďte schvalovatele a postup pro případ oznámeného obchodního nebo jiného zájmu člena výboru, správce či vlastníka zapojeného do výběru.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ve veřejném rejstříku mají Zdravá střecha (24519928) a Závady střech Praha (08645191) k 10. 5. 2026 stejného jednatele a jediného společníka. U JiViŠ (26750805) a AMONTA Group (05950325) jsou k 5. 3. 2025 stejní dva jednatelé a stejní dva společníci, každý s 50 % v obou společnostech.</dd><dt>Co si vyžádat od výboru</dt><dd>Potvrďte IČO všech skutečně oslovených firem, kdo je doporučil a jak bylo při srovnání zohledněno případné propojení. Uveďte schvalovatele a postup pro případ oznámeného obchodního nebo jiného zájmu člena výboru, správce či vlastníka zapojeného do výběru.</dd></dl>
         <p class="sources"><a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=24519928" target="_blank" rel="noopener noreferrer">Rejstřík Zdravá střecha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=08645191" target="_blank" rel="noopener noreferrer">Rejstřík Závady střech Praha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=26750805" target="_blank" rel="noopener noreferrer">Rejstřík JiViŠ</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=05950325" target="_blank" rel="noopener noreferrer">Rejstřík AMONTA</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník · §§ 159 a 1179</a></p>
       </article><article class="issue" id="cz-finding-unit-prices">
         <header><h3>Srovnání jednotkových cen střechy a lešení</h3><span class="chip gray">K ověření</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ve smluvních rozpočtech z roku 2025 vychází montáž, demontáž a základní použití lešení bez dopravy, sítí a průchodu na 267,30 Kč/m² za dva měsíce v Hostavicích (s podlahami do 30 m) a 143,34 Kč/m² za 61 dnů v Hadovité (lehké lešení bez podlah do 10 m). Jde o odlišné konstrukce. Stavitelství Dostál uvádí pro pokládku bobrovky v památkové zóně mimo Prahu orientačně 500–800 Kč/m² v roce 2026. Sazby jsou bez DPH.</dd><dt>Požadovaný výstup</dt><dd>Zpřístupněte položkový výkaz a předložte srovnání na stejný rozsah, zejména u pokládky a přířezů bobrovky, montáže a délky pronájmu lešení, výtahu a výměny oken. U nájmu ulice a místního poplatku doložte samostatné výpočty a úhrady.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Ve smluvních rozpočtech z roku 2025 vychází montáž, demontáž a základní použití lešení bez dopravy, sítí a průchodu na 267,30 Kč/m² za dva měsíce v Hostavicích (s podlahami do 30 m) a 143,34 Kč/m² za 61 dnů v Hadovité (lehké lešení bez podlah do 10 m). Jde o odlišné konstrukce. Stavitelství Dostál uvádí pro pokládku bobrovky v památkové zóně mimo Prahu orientačně 500–800 Kč/m² v roce 2026. Sazby jsou bez DPH.</dd><dt>Co si vyžádat od výboru</dt><dd>Zpřístupněte položkový výkaz a předložte srovnání na stejný rozsah, zejména u pokládky a přířezů bobrovky, montáže a délky pronájmu lešení, výtahu a výměny oken. U nájmu ulice a místního poplatku doložte samostatné výpočty a úhrady.</dd></dl>
         <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/soubor/40621228/SoD0257_2025_SMP14_1050.pdf" target="_blank" rel="noopener noreferrer">Hostavice · rozpočet, pol. 23–25</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/42240701/Smlouva_SML_2025_1409_OSIO.pdf" target="_blank" rel="noopener noreferrer">Hadovitá · rozpočet, pol. 6–8</a> <a href="https://www.strechy-na-klic.cz/blog/strecha-v-pamatkove-zone/" target="_blank" rel="noopener noreferrer">Orientační ceny pokrývače, 2026</a> <a href="https://praha6.cz/potrebuji-vyresit/prihlaseni-k-mistnimu-poplatku-za-uzivani-verejneho-prostranstvi-0400-006_8246.html" target="_blank" rel="noopener noreferrer">Praha 6 · místní poplatek</a></p>
       </article><article class="issue" id="cz-finding-lift">
         <header><h3>Výtah GEDA v technické specifikaci a rozpočtech</h3><span class="chip amber">Rozdíl k vysvětlení</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Příloha č. 1, oddíl 4, uvádí GEDA 200 pro oba domy. Rozpočet Domu 1 (příloha č. 2, s. 3) i rozpočet Domu 2 (příloha č. 3, s. 2, etapa 0) oceňují GEDA 500. Montáž, demontáž, 90 dní nájmu po 550 Kč, doprava a revize dávají 67 600 Kč bez DPH v každém rozpočtu. Celkem je rozpočtováno 135 200 Kč bez DPH.</dd><dt>Požadovaný výstup</dt><dd>Prosíme o vysvětlení rozdílu a o doložení typu a počtu skutečně použitých výtahů, délky nájmu a fakturace po domech. Podkladem jsou podepsaná smlouva a přílohy, záznamy o montáži a demontáži, deník, odsouhlasený soupis prací, faktury a doklady o úhradě.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Příloha č. 1, oddíl 4, uvádí GEDA 200 pro oba domy. Rozpočet Domu 1 (příloha č. 2, s. 3) i rozpočet Domu 2 (příloha č. 3, s. 2, etapa 0) oceňují GEDA 500. Montáž, demontáž, 90 dní nájmu po 550 Kč, doprava a revize dávají 67 600 Kč bez DPH v každém rozpočtu. Celkem je rozpočtováno 135 200 Kč bez DPH.</dd><dt>Co si vyžádat od výboru</dt><dd>Prosíme o vysvětlení rozdílu a o doložení typu a počtu skutečně použitých výtahů, délky nájmu a fakturace po domech. Podkladem jsou podepsaná smlouva a přílohy, záznamy o montáži a demontáži, deník, odsouhlasený soupis prací, faktury a doklady o úhradě.</dd></dl>
         <p class="sources"><a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Zápis z 2. 9. 2026 · přílohy č. 1–3 v archivu SVJ</a></p>
       </article><article class="issue" id="cz-finding-roof-totals">
         <header><h3>Červencová cena střechy a zářijový rozpočet oken</h3><span class="chip amber">Rozdíl k vysvětlení</span></header>
-        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Červencová příloha Opravy.pdf uvádí 5 286 732,08 Kč za střechu. Zářijové usnesení č. 2 stanoví 5 838 601,64 Kč s DPH. Rozdíl 551 869,56 Kč přesně odpovídá rozpočtu na čtyři okna FAKRO a související práce na Domě 2.</dd><dt>Požadovaný výstup</dt><dd>Doložte schválený rozsah výměny oken a pravidlo, podle něhož se náklady rozdělují mezi jednotky.</dd></dl>
+        <dl class="evidence"><dt>Podklad a zjištění</dt><dd>Červencová příloha Opravy.pdf uvádí 5 286 732,08 Kč za střechu. Zářijové usnesení č. 2 stanoví 5 838 601,64 Kč s DPH. Rozdíl 551 869,56 Kč přesně odpovídá rozpočtu na čtyři okna FAKRO a související práce na Domě 2.</dd><dt>Co si vyžádat od výboru</dt><dd>Doložte schválený rozsah výměny oken a pravidlo, podle něhož se náklady rozdělují mezi jednotky.</dd></dl>
         <p class="sources"><a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Zápisy z 2. 7. a 2. 9. · Opravy.pdf, s. 1, a příloha č. 4, s. 1</a></p>
       </article></div>
           </section>
-          <section class="section" id="cz-plan"><h2>Jak postupovat a kdy odpovědět</h2>
-            <div class="table-wrap" tabindex="0" role="region" aria-label="Jak postupovat a kdy odpovědět">
-              <table><thead><tr><th scope="col">Kdy</th><th scope="col">Kdo</th><th scope="col">Výstup</th></tr></thead><tbody><tr><th scope="row">Do 5 pracovních dnů</th><td>Výbor a správce</td><td>Potvrdit stav záboru a určit koordinátora. Obě lhůty v této žádosti počítáme od doručení.</td></tr><tr><th scope="row">Do 15 dnů</th><td>Výbor s AVEMA</td><td>Odpovědět bod po bodu. U otevřených bodů stanovit odpovědnou osobu, doklad, termín, způsob nahlížení a datum první aktualizace.</td></tr><tr><th scope="row">Souhrn k jednomu datu</th><td>Správce připraví, výbor ověří</td><td>Odsouhlasit banku, tvorbu a čerpání fondu, pohledávky a závazky podle splatnosti, stav vyúčtování, plnění rozpočtu, faktury a čerpání úvěru. U částek uvést zdroj a stav ověření.</td></tr></tbody></table>
-            </div>
-            <p class="measure">Prosíme, odlište potvrzené údaje, otevřené rozdíly a provedené opravy. Vlastníkům poskytněte souhrnné výsledky. Individuální evidenci plateb vyřizujte přímo s dotčeným vlastníkem.</p>
+          <section class="section" id="cz-plan"><h2>Jak postupovat společně</h2>
+            <ol class="measure"><li>Vyberte z přehledu otázky, které se týkají všech vlastníků, například skutečné náklady na střechu, účetní závěrky a podklady k hlasování.</li><li>Pošlete výboru společný seznam dotazů a připojte odkazy na konkrétní zápisy, rozpočty nebo přílohy.</li><li>Požádejte o písemné odpovědi s podklady a o datum, kdy výbor předloží souhrn všem vlastníkům.</li></ol>
           </section>
           <section class="section" id="cz-sources"><h2>Doklady a předpisy</h2><ul><li><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Smlouva TSK v registru</a> · <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">Příloha PDF</a></li><li><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin SVJ</a> · <a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Stanovy SVJ ve sbírce listin</a></li><li><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Web SVJ</a> · <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Archiv zápisů pro vlastníky</a></li><li><a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Zákon o účetnictví</a> · <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Výklad Finanční správy</a></li><li><a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Občanský zákoník</a> · <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Zákon o službách a podklady MMR</a> · <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Zákon o pozemních komunikacích</a></li></ul></section>
         </div>
-      <footer class="wrap foot"><p>Podklady k věcné odpovědi výboru a správce domu.</p></footer>
     </div>
 <div id="ru" class="edition" lang="ru" data-page-lang="ru" tabindex="-1">
-        <div class="wrap hero"><div class="meta">На 26 ноября 2026 года</div><h1>Сверка управления домом и бухгалтерии</h1><p>Материалы для правления SVJ и управляющей компании по учёту, решениям и ремонту. По каждому вопросу приведены документ и результат, который можно предоставить собственникам.</p>
-          <div class="actions"><a class="button primary" href="#ru-findings">Что нашли</a><a class="button" href="#ru-plan">Порядок и сроки</a></div>
+        <div class="wrap hero"><div class="meta">На 26 ноября 2026 года</div><h1>Что собственники могут проверить вместе</h1><p>По документам видно, что утвердило собрание, как изменилась смета кровли и по каким расходам ещё нужны счета или подтверждения оплаты. Собственники могут составить по этим материалам общий запрос правлению.</p>
+          <div class="actions"><a class="button primary" href="#ru-findings">Что нашли</a><a class="button" href="#ru-plan">Как действовать вместе</a></div>
         </div>
-        <nav class="band" aria-label="Разделы"><div class="wrap section-nav"><a href="#ru-findings">Что нашли</a><a href="#ru-plan">Порядок и сроки</a><a href="#ru-sources">Документы и нормы</a></div></nav>
+        <nav class="band" aria-label="Разделы"><div class="wrap section-nav"><a href="#ru-findings">Что нашли</a><a href="#ru-plan">Как действовать вместе</a><a href="#ru-sources">Документы и нормы</a></div></nav>
         <div class="wrap">
           <section class="section" id="ru-findings"><h2>Что сопоставить и подтвердить</h2>
             <ul class="issue-index"><li><a href="#ru-finding-permit">Занятие улицы и леса</a></li><li><a href="#ru-finding-accounts">Отчётность в Sbírka listin</a></li><li><a href="#ru-finding-handover">Передача учёта между управляющими</a></li><li><a href="#ru-finding-services">Расчёты за услуги за 2025 год</a></li><li><a href="#ru-finding-procedure">Голосования и материалы к решениям</a></li><li><a href="#ru-finding-procurement">Выбор поставщиков и связь между компаниями</a></li><li><a href="#ru-finding-unit-prices">Сравнение ставок на кровлю и леса</a></li><li><a href="#ru-finding-lift">Модель подъёмника GEDA в спецификации и сметах</a></li><li><a href="#ru-finding-roof-totals">Июльская цена кровли и сентябрьская смета окон</a></li></ul>
             <div class="flow"><article class="issue" id="ru-finding-permit">
         <header><h3>Занятие улицы и леса</h3><span class="chip ">Данные документа</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>Договор TSK № 2/26/1266/240 определяет период занятия улицы под леса, площадку и подъёмник с 24.08 по 24.11.2026. Сумма 133 920 Kč равна 96 м² × 93 дня × 15 Kč. Ставка совпадает с тарифом TSK за пределами Пражского исторического заповедника.</dd><dt>Что просим предоставить</dt><dd>Сообщите фактическую дату освобождения улицы. Если работы занимали улицу после 24.11, предоставьте новое разрешение и продление аренды. Укажите, кто сверял сроки и за чей счёт возможное продление.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>Договор TSK № 2/26/1266/240 определяет период занятия улицы под леса, площадку и подъёмник с 24.08 по 24.11.2026. Сумма 133 920 Kč равна 96 м² × 93 дня × 15 Kč. Ставка совпадает с тарифом TSK за пределами Пражского исторического заповедника.</dd><dt>Что запросить у правления</dt><dd>Сообщите фактическую дату освобождения улицы. Если работы занимали улицу после 24.11, предоставьте новое разрешение и продление аренды. Укажите, кто сверял сроки и за чей счёт возможное продление.</dd></dl>
         <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Реестр договоров · опубликованная запись</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">Оригинал PDF, ст. II и приложение о сроке</a> <a href="https://www.tsk-praha.cz/caste-dotazy/stavebni-zabor-bez-vykopu/" target="_blank" rel="noopener noreferrer">Тариф TSK</a> <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Закон о дорогах · § 25</a></p>
       </article><article class="issue" id="ru-finding-accounts">
         <header><h3>Отчётность в Sbírka listin</h3><span class="chip ">Данные документа</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>На дату сверки, 26.11.2026, среди шести опубликованных позиций дела S 10130/MSPH не выявлена бухгалтерская отчётность. Закон требует её публикации от организаций, внесённых в публичный реестр. За календарный 2025 год общий предельный срок — 31.12.2026.</dd><dt>Что просим предоставить</dt><dd>Дайте перечень по годам с датами составления, передачи на собрание, утверждения и подачи в реестр. Приложите подтверждения суда или укажите сроки восполнения. По ранним годам проверьте действовавшие тогда требования.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>На дату сверки, 26.11.2026, среди шести опубликованных позиций дела S 10130/MSPH не выявлена бухгалтерская отчётность. Закон требует её публикации от организаций, внесённых в публичный реестр. За календарный 2025 год общий предельный срок — 31.12.2026.</dd><dt>Что запросить у правления</dt><dd>Дайте перечень по годам с датами составления, передачи на собрание, утверждения и подачи в реестр. Приложите подтверждения суда или укажите сроки восполнения. По ранним годам проверьте действовавшие тогда требования.</dd></dl>
         <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin · S 10130/MSPH</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Закон о бухгалтерском учёте · § 21a</a> <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Разъяснение Finanční správa</a></p>
       </article><article class="issue" id="ru-finding-handover">
         <header><h3>Передача учёта между управляющими</h3><span class="chip gray">Нужна проверка</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>На сайте SVJ есть разделы протоколов, предписаний и расчётов. Вместе с банковскими выписками и учётом прежних управляющих это отправная точка для проверки. При передаче учёта управляющему за его ведение отвечает SVJ в силу § 5 ч. 2.</dd><dt>Что просим предоставить</dt><dd>Предоставьте акты передачи, перечень файлов и резервных копий и список недостающих документов. Для каждого пробела укажите период, где восстановить данные, ответственного и срок. По запросам собственников предложите ознакомиться с документами и сделать копии по § 1179.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>На сайте SVJ есть разделы протоколов, предписаний и расчётов. Вместе с банковскими выписками и учётом прежних управляющих это отправная точка для проверки. При передаче учёта управляющему за его ведение отвечает SVJ в силу § 5 ч. 2.</dd><dt>Что запросить у правления</dt><dd>Предоставьте акты передачи, перечень файлов и резервных копий и список недостающих документов. Для каждого пробела укажите период, где восстановить данные, ответственного и срок. По запросам собственников предложите ознакомиться с документами и сделать копии по § 1179.</dd></dl>
         <p class="sources"><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Сайт SVJ</a> <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Архив протоколов · вход для собственников</a> <a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Закон о бухгалтерии · §§ 5, 8 и 31</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс · § 1179</a></p>
       </article><article class="issue" id="ru-finding-services">
         <header><h3>Расчёты за услуги за 2025 год</h3><span class="chip gray">Нужна проверка</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>Если расчётный период совпадает с календарным годом, срок доставки по § 7 ч. 1 приходился на 30.04.2026. Для вывода о конкретном случае нужны дата и способ доставки.</dd><dt>Что просим предоставить</dt><dd>Сообщите число составленных и вручённых расчётов, даты подтверждённой доставки и срок исправлений. При проверке отдельно учтите фактически полученные авансы за услуги, взносы на управление, долгосрочные и целевые взносы. По дому предоставьте совокупный итог.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>Если расчётный период совпадает с календарным годом, срок доставки по § 7 ч. 1 приходился на 30.04.2026. Для вывода о конкретном случае нужны дата и способ доставки.</dd><dt>Что запросить у правления</dt><dd>Сообщите число составленных и вручённых расчётов, даты подтверждённой доставки и срок исправлений. При проверке отдельно учтите фактически полученные авансы за услуги, взносы на управление, долгосрочные и целевые взносы. По дому предоставьте совокупный итог.</dd></dl>
         <p class="sources"><a href="https://e-sbirka.gov.cz/sb/2013/67" target="_blank" rel="noopener noreferrer">Закон об услугах · §§ 7–8</a> <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Текст закона и методика MMR</a></p>
       </article><article class="issue" id="ru-finding-procedure">
         <header><h3>Голосования и материалы к решениям</h3><span class="chip gray">Нужна проверка</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>Статья III.5 устава требует уведомить членов письменно минимум за 15 дней до собрания и дать материалы либо указать, где с ними ознакомиться. Статья III.14 предусматривает 20 дней с даты отправки предложения при заочном голосовании.</dd><dt>Что просим предоставить</dt><dd>Для каждого проверяемого решения дайте полный текст, дату отправки, сведения о доступе к материалам, доли и подсчёт действительных голосов. Укажите, какое большинство требовалось. По кровле приложите подписанный договор, допсоглашения, детализацию цены, данные о выдаче кредита и реестр платежей.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>Статья III.5 устава требует уведомить членов письменно минимум за 15 дней до собрания и дать материалы либо указать, где с ними ознакомиться. Статья III.14 предусматривает 20 дней с даты отправки предложения при заочном голосовании.</dd><dt>Что запросить у правления</dt><dd>Для каждого проверяемого решения дайте полный текст, дату отправки, сведения о доступе к материалам, доли и подсчёт действительных голосов. Укажите, какое большинство требовалось. По кровле приложите подписанный договор, допсоглашения, детализацию цены, данные о выдаче кредита и реестр платежей.</dd></dl>
         <p class="sources"><a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Устав в реестре · ст. III.5, III.10 и III.14</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс · §§ 1206–1214</a></p>
       </article><article class="issue" id="ru-finding-procurement">
         <header><h3>Выбор поставщиков и связь между компаниями</h3><span class="chip ">Данные документа</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>В публичном реестре у Zdravá střecha (24519928) и Závady střech Praha (08645191) на 10.05.2026 указан один и тот же директор и единственный участник. У JiViŠ (26750805) и AMONTA Group (05950325) на 05.03.2025 были одни и те же два директора и участника, у каждого по 50 % в обеих компаниях.</dd><dt>Что просим предоставить</dt><dd>Подтвердите IČO всех приглашённых поставщиков, укажите, кто их рекомендовал и как учитывалась возможная связь при сравнении предложений. Сообщите, кто утверждал выбор и какой порядок применяется, если член правления, управляющая компания или участвующий в выборе собственник заявили о деловом или ином интересе.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>В публичном реестре у Zdravá střecha (24519928) и Závady střech Praha (08645191) на 10.05.2026 указан один и тот же директор и единственный участник. У JiViŠ (26750805) и AMONTA Group (05950325) на 05.03.2025 были одни и те же два директора и участника, у каждого по 50 % в обеих компаниях.</dd><dt>Что запросить у правления</dt><dd>Подтвердите IČO всех приглашённых поставщиков, укажите, кто их рекомендовал и как учитывалась возможная связь при сравнении предложений. Сообщите, кто утверждал выбор и какой порядок применяется, если член правления, управляющая компания или участвующий в выборе собственник заявили о деловом или ином интересе.</dd></dl>
         <p class="sources"><a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=24519928" target="_blank" rel="noopener noreferrer">Реестр Zdravá střecha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=08645191" target="_blank" rel="noopener noreferrer">Реестр Závady střech Praha</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=26750805" target="_blank" rel="noopener noreferrer">Реестр JiViŠ</a> <a href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=05950325" target="_blank" rel="noopener noreferrer">Реестр AMONTA</a> <a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс · §§ 159 и 1179</a></p>
       </article><article class="issue" id="ru-finding-unit-prices">
         <header><h3>Сравнение ставок на кровлю и леса</h3><span class="chip gray">Нужна проверка</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>В договорных сметах 2025 года монтаж, демонтаж и базовая аренда лесов без доставки, сеток и прохода составляют 267,30 Kč/м² за два месяца в Hostavice (с настилами, до 30 м) и 143,34 Kč/м² за 61 день на Hadovitá (лёгкие, без настилов, до 10 м). Конструкции различаются. Stavitelství Dostál приводит на 2026 год ориентир 500–800 Kč/м² за укладку Bobrovka в охранной зоне вне Праги. Ставки без НДС.</dd><dt>Что просим предоставить</dt><dd>Дайте построчную смету и сравнение на одинаковый объём. Просим проверить укладку и подрезку Bobrovka, монтаж и срок аренды лесов, подъёмник и замену окон. По аренде улицы и местному сбору представьте раздельные расчёты и подтверждение оплаты.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>В договорных сметах 2025 года монтаж, демонтаж и базовая аренда лесов без доставки, сеток и прохода составляют 267,30 Kč/м² за два месяца в Hostavice (с настилами, до 30 м) и 143,34 Kč/м² за 61 день на Hadovitá (лёгкие, без настилов, до 10 м). Конструкции различаются. Stavitelství Dostál приводит на 2026 год ориентир 500–800 Kč/м² за укладку Bobrovka в охранной зоне вне Праги. Ставки без НДС.</dd><dt>Что запросить у правления</dt><dd>Дайте построчную смету и сравнение на одинаковый объём. Просим проверить укладку и подрезку Bobrovka, монтаж и срок аренды лесов, подъёмник и замену окон. По аренде улицы и местному сбору представьте раздельные расчёты и подтверждение оплаты.</dd></dl>
         <p class="sources"><a href="https://smlouvy.gov.cz/smlouva/soubor/40621228/SoD0257_2025_SMP14_1050.pdf" target="_blank" rel="noopener noreferrer">Hostavice · позиции 23–25</a> <a href="https://smlouvy.gov.cz/smlouva/soubor/42240701/Smlouva_SML_2025_1409_OSIO.pdf" target="_blank" rel="noopener noreferrer">Hadovitá · позиции 6–8</a> <a href="https://www.strechy-na-klic.cz/blog/strecha-v-pamatkove-zone/" target="_blank" rel="noopener noreferrer">Ориентир кровельщика, 2026</a> <a href="https://praha6.cz/potrebuji-vyresit/prihlaseni-k-mistnimu-poplatku-za-uzivani-verejneho-prostranstvi-0400-006_8246.html" target="_blank" rel="noopener noreferrer">Praha 6 · местный сбор</a></p>
       </article><article class="issue" id="ru-finding-lift">
         <header><h3>Модель подъёмника GEDA в спецификации и сметах</h3><span class="chip amber">Расхождение для сверки</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>В приложении № 1, разд. 4, для обоих корпусов указан GEDA 200. В сметах корпуса 1 (приложение № 2, с. 3) и корпуса 2 (приложение № 3, с. 2, этап 0) заложен GEDA 500. Монтаж, демонтаж, 90 дней аренды по 550 Kč, доставка и ревизия дают 67 600 Kč без НДС в каждой смете. Общая сметная сумма — 135 200 Kč без НДС.</dd><dt>Что просим предоставить</dt><dd>Просим объяснить разницу и подтвердить модель, число установок, дни аренды и выставленные суммы по каждому корпусу. Для сверки нужны подписанный договор с приложениями, акты монтажа и демонтажа, журнал, согласованная ведомость работ, счета и подтверждения оплаты.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>В приложении № 1, разд. 4, для обоих корпусов указан GEDA 200. В сметах корпуса 1 (приложение № 2, с. 3) и корпуса 2 (приложение № 3, с. 2, этап 0) заложен GEDA 500. Монтаж, демонтаж, 90 дней аренды по 550 Kč, доставка и ревизия дают 67 600 Kč без НДС в каждой смете. Общая сметная сумма — 135 200 Kč без НДС.</dd><dt>Что запросить у правления</dt><dd>Просим объяснить разницу и подтвердить модель, число установок, дни аренды и выставленные суммы по каждому корпусу. Для сверки нужны подписанный договор с приложениями, акты монтажа и демонтажа, журнал, согласованная ведомость работ, счета и подтверждения оплаты.</dd></dl>
         <p class="sources"><a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Протокол 02.09.2026 · приложения № 1–3 в архиве SVJ</a></p>
       </article><article class="issue" id="ru-finding-roof-totals">
         <header><h3>Июльская цена кровли и сентябрьская смета окон</h3><span class="chip amber">Расхождение для сверки</span></header>
-        <dl class="evidence"><dt>Документ и вывод</dt><dd>В июльском приложении Opravy.pdf кровля стоит 5 286 732,08 Kč. Сентябрьское решение № 2 устанавливает 5 838 601,64 Kč с НДС. Разница 551 869,56 Kč точно совпадает со сметой на четыре окна FAKRO и сопутствующие работы по дворовому корпусу.</dd><dt>Что просим предоставить</dt><dd>Просим предоставить утверждённый объём работ по окнам и объяснить, по какому правилу расходы распределяют между помещениями.</dd></dl>
+        <dl class="evidence"><dt>Документ и вывод</dt><dd>В июльском приложении Opravy.pdf кровля стоит 5 286 732,08 Kč. Сентябрьское решение № 2 устанавливает 5 838 601,64 Kč с НДС. Разница 551 869,56 Kč точно совпадает со сметой на четыре окна FAKRO и сопутствующие работы по дворовому корпусу.</dd><dt>Что запросить у правления</dt><dd>Просим предоставить утверждённый объём работ по окнам и объяснить, по какому правилу расходы распределяют между помещениями.</dd></dl>
         <p class="sources"><a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Протоколы 02.07 и 02.09 · Opravy.pdf, с. 1, и приложение № 4, с. 1</a></p>
       </article></div>
           </section>
-          <section class="section" id="ru-plan"><h2>Порядок сверки и сроки ответа</h2>
-            <div class="table-wrap" tabindex="0" role="region" aria-label="Порядок сверки и сроки ответа">
-              <table><thead><tr><th scope="col">Когда</th><th scope="col">Кто</th><th scope="col">Результат</th></tr></thead><tbody><tr><th scope="row">В течение 5 рабочих дней</th><td>Правление и управляющая компания</td><td>Подтвердить состояние участка улицы и назначить координатора. Оба предложенных срока считаются со дня получения обращения.</td></tr><tr><th scope="row">В течение 15 дней</th><td>Правление с AVEMA</td><td>Ответить по пунктам. По открытым вопросам указать ответственного, документ, срок, способ ознакомиться и дату первого отчёта.</td></tr><tr><th scope="row">Сводка на одну дату</th><td>Управляющая готовит, правление проверяет</td><td>Сверить банк, поступления и расходы фонда, дебиторку и обязательства по срокам, расчёты за услуги, исполнение бюджета, счета и выдачу кредита. По суммам указать источник и статус проверки.</td></tr></tbody></table>
-            </div>
-            <p class="measure">Просим обозначить подтверждённые цифры, открытые расхождения и внесённые исправления. Для собственников подготовьте общую сводку. Карточку платежей передавайте соответствующему собственнику.</p>
+          <section class="section" id="ru-plan"><h2>Как действовать вместе</h2>
+            <ol class="measure"><li>Выберите из перечня вопросы, общие для собственников. Например, фактические расходы на кровлю, бухгалтерская отчётность и документы голосований.</li><li>Направьте правлению один список вопросов со ссылками на конкретные протоколы, сметы или приложения.</li><li>Попросите письменный ответ с документами и дату, когда правление представит общую сводку собственникам.</li></ol>
           </section>
           <section class="section" id="ru-sources"><h2>Документы и нормы</h2><ul><li><a href="https://smlouvy.gov.cz/smlouva/39247362" target="_blank" rel="noopener noreferrer">Договор TSK в реестре</a> · <a href="https://smlouvy.gov.cz/smlouva/soubor/47341582/TSKRX00A0NYC.pdf" target="_blank" rel="noopener noreferrer">PDF договора с приложениями</a></li><li><a href="https://or.justice.cz/ias/ui/vypis-sl-firma?subjektId=45909" target="_blank" rel="noopener noreferrer">Sbírka listin SVJ</a> · <a href="https://or.justice.cz/ias/ui/vypis-sl-detail?dokument=80258708&amp;subjektId=45909&amp;spis=396505" target="_blank" rel="noopener noreferrer">Устав SVJ в реестре</a></li><li><a href="https://www.gotthardska.cz/" target="_blank" rel="noopener noreferrer">Сайт SVJ</a> · <a href="https://www.gotthardska.cz/slozka/zapisy-svj-709/" target="_blank" rel="noopener noreferrer">Архив протоколов для собственников</a></li><li><a href="https://e-sbirka.gov.cz/sb/1991/563?odkazId=34209939" target="_blank" rel="noopener noreferrer">Закон о бухгалтерском учёте</a> · <a href="https://app.fs.gov.cz/dotazy-verejnosti/dotaz/zverejneni-ucetni-zaverky-spolecenstvim-vlastniku-jednotek-5354" target="_blank" rel="noopener noreferrer">Разъяснение Finanční správa</a></li><li><a href="https://e-sbirka.gov.cz/sb/2012/89" target="_blank" rel="noopener noreferrer">Гражданский кодекс</a> · <a href="https://www.mmr.gov.cz/cs/ministerstvo/bytova-politika/sluzby-spojene-s-uzivanim-bytu-a-nebytovych-prosto/zakon-o-sluzbach" target="_blank" rel="noopener noreferrer">Закон об услугах и документы MMR</a> · <a href="https://e-sbirka.gov.cz/sb/1997/13" target="_blank" rel="noopener noreferrer">Закон о дорогах</a></li></ul></section>
         </div>
-      <footer class="wrap foot"><p>Материалы для предметного ответа правления и управляющей компании.</p></footer>
     </div></main>
 <script>const languageLinks = document.querySelectorAll('[data-lang]');
 const languagePages = document.querySelectorAll('[data-page-lang]');
@@ -370,74 +350,6 @@ if (protectedEdition) {
     if (!link || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
     if (link.getAttribute('href') === location.hash) showSection(currentSection(), true);
   });
-}
-
-const calculator = document.querySelector('#calculator');
-if (calculator) {
-  const fields = [...calculator.querySelectorAll('input')];
-  const output = calculator.querySelector('#estimate-result');
-  const example = [20000, 70, 10000, 60, 40000, 30, 25000, 20000, 30];
-  const currency = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'CZK' });
-
-  function calculate() {
-    let invalid = false;
-    const values = fields.map(field => {
-      const input = field.value.trim();
-      const clean = input.replace(/[ \u00a0\u202f]/g, '').replace(',', '.');
-      const amount = clean === '' ? 0 : Number(clean);
-      const valid = /^(?:(?:\d+|\d{1,3}(?:[ \u00a0\u202f]\d{3})+)(?:[,.]\d{1,2})?)?$/.test(input)
-        && Number.isSafeInteger(Math.round(amount * 100)) && (field.dataset.percent !== 'yes' || amount <= 100);
-      if (valid) {
-        field.removeAttribute('aria-invalid');
-      } else {
-        field.setAttribute('aria-invalid', 'true');
-        invalid = true;
-      }
-      return amount;
-    });
-    if (invalid) {
-      output.textContent = 'Проверьте выделенные поля. Введите неотрицательные суммы и вероятности от 0 до 100 % с точностью до двух знаков.';
-      return;
-    }
-    if (fields.every(field => field.value.trim() === '')) {
-      output.textContent = 'Введите собственные оценки или откройте условный пример.';
-      return;
-    }
-    const [avoided, avoidedChance, refund, refundChance, saved, savedChance, fees, adverse, adverseChance] = values;
-    const expectedBenefit = (avoided * avoidedChance + refund * refundChance + saved * savedChance) / 100;
-    const expectedAdverse = adverse * adverseChance / 100;
-    const expectedNet = expectedBenefit - expectedAdverse - fees;
-    const lines = [
-      ['Ожидаемая денежная выгода до расходов', expectedBenefit],
-      ['Ожидаемые расходы другой стороны', expectedAdverse],
-      ['Ожидаемый результат после расходов', expectedNet],
-      ['Максимальный фиксированный бюджет при этих оценках', Math.max(0, expectedBenefit - expectedAdverse)],
-      ['Если выгоды нет и взысканы все указанные расходы', -(fees + adverse)]
-    ];
-    const list = document.createElement('ul');
-    for (const [label, value] of lines) {
-      const item = document.createElement('li');
-      const amount = document.createElement('strong');
-      amount.className = 'number';
-      amount.textContent = currency.format(value);
-      item.append(label + ' — ', amount);
-      list.append(item);
-    }
-    output.replaceChildren(list);
-  }
-
-  calculator.addEventListener('submit', event => {
-    event.preventDefault();
-    calculate();
-    output.focus();
-  });
-  calculator.querySelector('[data-example]').addEventListener('click', () => {
-    fields.forEach((field, index) => { field.value = String(example[index]); });
-    calculate();
-    output.focus();
-  });
-  calculator.addEventListener('reset', () => requestAnimationFrame(calculate));
-  fields.forEach(field => field.addEventListener('input', () => field.removeAttribute('aria-invalid')));
 }
 
 let printDetails = [];
